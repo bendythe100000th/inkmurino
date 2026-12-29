@@ -10,7 +10,7 @@ sudo ./install.sh
 # Linux на базе Debian (например Ubuntu)
 перейдите в последний релиз, скачайте debian-пакет, установите его.
 # Windows
-к сожалению хрен вам. Ставьте Ubuntu!
+Установите Tk-редакцию (В версии которая в данном репозитории используется GTK, установка которого может быть проблемой на Windows.), выполнив ссылке: https://github.com/bendythe100000th/inkmurino_tk
 # MacOS
 Скачайте и откройте файл по ссылке: https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh
 ```sh
