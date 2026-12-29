@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=InkMurino
+GenericName=Чернильное Мурино
+Comment=Покадровая анимация, предпросмотр, экспорт в AVI
+Exec=python3 /usr/bin/inkmurino/inkmurino.py
+Icon=inkmurino
+Categories=Graphics;Video;
+Terminal=true
+StartupNotify=true
