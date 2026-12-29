@@ -5,7 +5,8 @@ InkMurino (Чернильное Мурино) - программа для stop-m
 ```bash
 git clone https://github.com/bendythe100000th/inkmurino.git
 cd inkmurino
-sudo ./install.sh```
+sudo ./install.sh
+```
 # Linux на базе Debian (например Ubuntu)
 перейдите в последний релиз, скачайте debian-пакет, установите его.
 # Windows
@@ -15,5 +16,6 @@ sudo ./install.sh```
 ```sh
 brew install python pygobject3 gtk+3 opencv git
 pip3 install pyobjc-framework-AVFoundation
-git clone https://github.com/bendythe100000th/inkmurino.git```
+git clone https://github.com/bendythe100000th/inkmurino.git
+```
 Перейдите в созданную папку inkmurino и откройте файл inkmurino.py
